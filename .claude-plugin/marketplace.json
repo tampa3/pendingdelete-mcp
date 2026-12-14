@@ -1,0 +1,15 @@
+{
+  "name": "pendingdelete",
+  "description": "PendingDelete.net for Claude Code: search pending delete and recently dropped domain names.",
+  "owner": {
+    "name": "Pending Delete LLC",
+    "url": "https://pendingdelete.net"
+  },
+  "plugins": [
+    {
+      "name": "pendingdelete",
+      "source": "./",
+      "description": "Search pending delete and recently dropped domain names, with drop times, Rank and Linking Domains."
+    }
+  ]
+}

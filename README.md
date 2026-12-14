@@ -66,6 +66,14 @@ In developer mode, on the plans that have it: **Settings → Apps → Advanced s
 
 ### Claude Code
 
+As a plugin, from this repository's marketplace:
+
+```
+/plugin install pendingdelete --marketplace tampa3/pendingdelete-mcp
+```
+
+Or add the server on its own:
+
 ```sh
 claude mcp add --transport http pendingdelete https://mcp.pendingdelete.net/mcp
 ```

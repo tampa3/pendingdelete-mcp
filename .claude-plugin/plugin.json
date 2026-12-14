@@ -1,0 +1,30 @@
+{
+  "name": "pendingdelete",
+  "displayName": "PendingDelete.net",
+  "version": "1.0.0",
+  "description": "Search pending delete and recently dropped domain names, with drop times, Rank and Linking Domains. Remote, read-only, no key.",
+  "author": {
+    "name": "Pending Delete LLC",
+    "url": "https://pendingdelete.net"
+  },
+  "homepage": "https://pendingdelete.net/mcp-server",
+  "repository": "https://github.com/tampa3/pendingdelete-mcp",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://pendingdelete.net/privacy",
+  "keywords": [
+    "domains",
+    "expired-domains",
+    "pending-delete",
+    "dropped-domains",
+    "whois",
+    "rdap",
+    "mcp"
+  ],
+  "mcpServers": {
+    "pendingdelete": {
+      "type": "http",
+      "url": "https://mcp.pendingdelete.net/mcp"
+    }
+  }
+}
